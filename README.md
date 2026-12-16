@@ -9,10 +9,9 @@ My background is in front-end and commerce architecture: micro-frontends, multi-
 ## Selected work
 
 - **Commerce and life sciences delivery (GSPANN).** As Associate Director, I oversaw a portfolio of around 60 people across several clients, including IPSY, Alo Yoga and Danaher's life sciences businesses. I looked after delivery, staffing and onboarding, along with resource costing, utilisation and forecasting.
-- **AI research assistant (GSPANN, for Abcam).** Managed the four-person team of front-end, Python and AI engineers we placed on [MollAI](https://www.abcam.com/en-us/mollai), a multi-agent chat assistant for researchers. It started as a proof of concept and is now live on abcam.com. *LangChain, AWS Bedrock, RAG, React*
 - **Restaurant platforms (Inspire Brands).** Helped set up the Hyderabad engineering centre and ran five cross-functional pods supporting Arby's, Buffalo Wild Wings and Sonic across web and mobile.
 - **In-house products (ValueLabs).** Took two products from proof of concept to production, including a hiring portal that replaced a licensed applicant tracking system. I was architect, Scrum Master and product owner.
-- **AngularJS to Angular migration (eureQa).** Moved the product over in phases, using micro-frontends behind an Nginx reverse proxy.
+- **AngularJS to Angular migration (eureQa, DigitalOne).** Moved the product over in phases, using micro-frontends behind an Nginx reverse proxy.
 
 ## What I work with
 
