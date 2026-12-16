@@ -1,24 +1,38 @@
-### Hi there 👋
+# Hi, I'm Vidya Sagar 👋
 
+**Engineering and delivery leader in Hyderabad, India.** I have 19+ years in enterprise software, 11+ of them leading teams, and I still build.
 
+My background is in front-end and commerce architecture: micro-frontends, multi-tenant platforms and headless storefronts. These days I spend my learning time on AI systems, and on where they're useful in eCommerce.
 
-Welcome..! Here are some things to get you know about me:
+[LinkedIn](https://www.linkedin.com/in/narikenabilli) · [Email](mailto:narikenabilli@gmail.com)
 
-- 🔭 I’m currently working on UI, Angular, React, Generative AI, Ollama, n8n, langchain.....
-- 🌱 I’m currently learning on how to integrate UI Libraries with Generative AI Tools [ChatGPT - Code Generator - with React](https://github.com/narikenabilli/chatgpt-react)
-- 💬 Ask me about Micro Frontend Architecture, Multi Tenant Architecture, JavaScript Frameworks like Angular, React, Git, Project Management, Product Management, Engineering Best Practices, Delivery etc..,
-- You can download my [Resume](https://github.com/user-attachments/files/17362117/VidyaSagar_Resume.pdf) here.
+## Selected work
 
-<!--
-**narikenabilli/narikenabilli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
+- **Commerce and life sciences delivery (GSPANN).** As Associate Director, I oversaw a portfolio of around 60 people across several clients, including IPSY, Alo Yoga and Danaher's life sciences businesses. I looked after delivery, staffing and onboarding, along with resource costing, utilisation and forecasting.
+- **AI research assistant (GSPANN, for Abcam).** Managed the four-person team of front-end, Python and AI engineers we placed on [MollAI](https://www.abcam.com/en-us/mollai), a multi-agent chat assistant for researchers. It started as a proof of concept and is now live on abcam.com. *LangChain, AWS Bedrock, RAG, React*
+- **Restaurant platforms (Inspire Brands).** Helped set up the Hyderabad engineering centre and ran five cross-functional pods supporting Arby's, Buffalo Wild Wings and Sonic across web and mobile.
+- **In-house products (ValueLabs).** Took two products from proof of concept to production, including a hiring portal that replaced a licensed applicant tracking system. I was architect, Scrum Master and product owner.
+- **AngularJS to Angular migration (eureQa).** Moved the product over in phases, using micro-frontends behind an Nginx reverse proxy.
 
-  -->
-  
-📫 How to reach me: narikenabilli@gmail.com 
-- 😄 Pronouns: He/Him
-- ⚡ Fun fact: Love to break, learn and code new technologies, playing with my kids
+## What I work with
 
+| Area | Tools |
+| --- | --- |
+| Front end | React, Next.js, Angular, TypeScript, Tailwind CSS, MUI |
+| Back end and data | Node.js, Java Spring Boot, PostgreSQL, Supabase, Redis, Solr |
+| Cloud and delivery | AWS, Docker, Jenkins, SonarQube |
+| AI | LangChain, AWS Bedrock, RAG, Ollama |
 
-![Vidya Sagar's GitHub stats](https://github-readme-stats.vercel.app/api?username=narikenabilli&theme=dark&show_icons=true)
+TOGAF certified · Executive Program in Business Analytics, IIM Calcutta
+
+## About this GitHub
+
+Most of my recent work is in private repositories, so what's public here is largely forks and older experiments.
+
+## Ask me about
+
+- Splitting a large front end into micro-frontends, and when not to
+- Moving a legacy UI to a modern framework while it stays in production
+- Building and running engineering teams across India and the US
+
+Away from work, I'm usually playing with my kids or taking some new technology apart.
