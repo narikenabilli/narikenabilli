@@ -4,7 +4,7 @@
 
 My background is in front-end and commerce architecture: micro-frontends, multi-tenant platforms and headless storefronts. These days I spend my learning time on AI systems, and on where they're useful in eCommerce.
 
-[LinkedIn](https://www.linkedin.com/in/narikenabilli) · [Email](mailto:narikenabilli@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/narikenabilli) · [Email](mailto:narikenabilli@gmail.com)
 
 ## Selected work
 
